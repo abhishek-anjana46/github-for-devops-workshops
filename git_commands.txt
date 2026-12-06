@@ -4,5 +4,5 @@ git add testing.py
 git rm --cached                                                                                                         
 git commit -m "Added testing files"                                                                                
 git config user.email "abhishekkr54446@gmail.com"                                                                  
-rm testing.py                                                                                                                                                                                                              
+git rm testing.py                                                                                                                                                                                                              
 git restore testing.py
